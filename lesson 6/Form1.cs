@@ -44,7 +44,7 @@ namespace lesson_6
             
                 heroName = nameInput.Text;
                      outputLabel.Text = "hello "+heroName ; }
-            //when you put somthing in quotes it tells the program what to output
+            //when you put somthing in quotes it tells the program what to output 
 
             
 
